@@ -1,0 +1,5 @@
+# Day 1 summary
+
+1. Game of 5 link: https://gameof5.com/d.html#!/?teacher=9KXHxUezF3PDUdZgoG4optm4p6V2&cname=SummerCovid
+
+2. Github account creation and repo/wiki
