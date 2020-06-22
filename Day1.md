@@ -7,3 +7,7 @@
 3. NEVER EVER put spaces in file/folder names.
 
 4. Save work files in desktop/work
+
+5. IDLE prefrences
+
+6. Upload code onto respitory
